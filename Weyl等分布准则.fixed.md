@@ -95,7 +95,9 @@ $$
 现在进行估计：
 
 $$
-\begin{align}\left\lvert  \frac{1}{N}\sum_{n=1}^{N}f(x_{n})-\int_{0}^{1}f(x)\ \mathrm{d}x  \right\rvert&\le \left\lvert  \frac{1}{N}\sum_{n=1}^{N}f(x_{n})- S_{M}  \right\rvert+\left\lvert  S_{M}-\int_{0}^{1}f(x)\ \mathrm{d}x  \right\rvert\\ &\le \left\lvert    \sum_{m=1}^{M} \left(\frac{1}{N} \sum_{n\le N,x_{n}\in[\frac{m-1}{M}, \frac{m}{M})}f(x_{n})-  \frac{1}{M}f\left( \frac{m-1}{M} \right)  \right)\right\rvert\\&+\left\lvert  S_{M}-\int_{0}^{1} f(x)\ \mathrm{d}x  \right\rvert   \\ &\le \sup_{\lvert x-y \rvert\le \frac{1}{M} }\lvert f(x)-f(y) \rvert\cdot \sum_{m=1}^{M} \left\lvert  \frac{1}{N}\sum_{n\le N,x_{n}\in\left[ \frac{m-1}{M}, \frac{m}{M} \right)} 1- \frac{1}{M} \right\rvert\\&+\left\lvert  S_{M}-\int_{0}^{1} f(x)\ \mathrm{d}x  \right\rvert.    \end{align}
+\begin{align}
+\left\lvert  \frac{1}{N}\sum_{n=1}^{N}f(x_{n})-\int_{0}^{1}f(x)\ \mathrm{d}x  \right\rvert&\le \left\lvert  \frac{1}{N}\sum_{n=1}^{N}f(x_{n})- S_{M}  \right\rvert+\left\lvert  S_{M}-\int_{0}^{1}f(x)\ \mathrm{d}x  \right\rvert\\ &\le \left\lvert    \sum_{m=1}^{M} \left(\frac{1}{N} \sum_{n\le N,x_{n}\in[\frac{m-1}{M}, \frac{m}{M})}f(x_{n})-  \frac{1}{M}f\left( \frac{m-1}{M} \right)  \right)\right\rvert\\&+\left\lvert  S_{M}-\int_{0}^{1} f(x)\ \mathrm{d}x  \right\rvert   \\ &\le \sup_{\lvert x-y \rvert\le \frac{1}{M} }\lvert f(x)-f(y) \rvert\cdot \sum_{m=1}^{M} \left\lvert  \frac{1}{N}\sum_{n\le N,x_{n}\in\left[ \frac{m-1}{M}, \frac{m}{M} \right)} 1- \frac{1}{M} \right\rvert\\&+\left\lvert  S_{M}-\int_{0}^{1} f(x)\ \mathrm{d}x  \right\rvert.    
+\end{align}
 $$
 
 当固定误差$`\varepsilon>0`$时，先确定$`M=M(\varepsilon)`$充分大，使得$`\left\lvert  S_{M}-\int_{0}^{1}f  \right\rvert\le \frac{\varepsilon}{2},\quad\sup_{\lvert x-y \rvert\le \frac{1}{M}}\lvert f(x)-f(y) \rvert\le 1`$，然后确定充分大的$`N_{1}=N_{1}(\varepsilon,M)=N_{1}(\varepsilon)`$，使得对于任何$`m=1,2,\dots,M`$都有
