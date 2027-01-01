@@ -1,0 +1,44 @@
+# Quartz 站点配置（仅笔记仓库）
+# 完整配置项见 https://quartz.jzhao.xyz/configuration
+extends: default
+
+configuration:
+  pageTitle: "数学笔记"
+  pageTitleSuffix: ""
+  baseUrl: "foolwilderz.github.io/Math"
+  locale: "zh-CN"
+
+  # 不启用统计脚本
+  analytics: null
+
+  # 中文笔记里常用 Obsidian 的 [[双链]]；使用最短路径解析
+  links:
+    markdownLinkResolution: "shortest"
+
+  # 字体由本站自己托管，不依赖访问者的 Google Fonts 网络
+  fonts:
+    fontOrigin: "selfHosted"
+
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+
+plugins:
+  # 使用 MathJax 而不是默认的 KaTeX，兼容性更贴近 Obsidian/LaTeX
+  - source: "@quartz-community/latex"
+    enabled: true
+    options:
+      renderEngine: "mathjax"
+    order: 80
+
+  # 页脚只保留仓库链接
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: "https://github.com/Foolwilderz/Math"
+        "Discord Community": null
+
+  # 使用 username.github.io/仓库名 的项目站点，不需要自定义域名 CNAME 文件
+  - source: "@quartz-community/cname"
+    enabled: false

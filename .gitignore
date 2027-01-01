@@ -1,0 +1,10 @@
+.obsidian/
+.trash/
+private/
+templates/
+node_modules/
+public/
+.quartz-cache/
+.quartz/
+.DS_Store
+Thumbs.db
